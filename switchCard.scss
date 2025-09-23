@@ -1,6 +1,18 @@
+section{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1500px;
+    gap: 14px;
+}
 div{
     height: 400px;
     width: 400px;
     border-style: outset;
-    border-color: black;
+    border-width: 3px;
+    border-color: rgba(4, 0, 255, 0.32);
+    transition: 3s;
+    background-image: linear-gradient(red, blue);
+    &:hover{
+        rotate: x 90deg;
+    }
 }
