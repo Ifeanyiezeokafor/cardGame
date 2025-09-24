@@ -1,7 +1,7 @@
+/*for the square container*/
 section {
   display: flex;
   flex-wrap: wrap;
-  max-width: 1500px;
   gap: 14px;
 }
 
@@ -10,7 +10,7 @@ div {
   width: 400px;
   border-style: outset;
   border-width: 3px;
-  border-color: rgba(4, 0, 255, 0.32);
+  border-color: rgba(96, 95, 131, 0.32);
   transition: 3s;
   background-image: linear-gradient(red, blue);
 }
