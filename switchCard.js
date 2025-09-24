@@ -10,4 +10,5 @@ function toCircle(){
         })
     })
 }
+/*to convert the square to circles and back to the square"*/
 toCircle()
